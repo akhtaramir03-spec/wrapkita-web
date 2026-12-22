@@ -1,0 +1,13 @@
+{
+  "name": "wrapkita-web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Website Kedai Wrap WRAPKITA (HTML, CSS, JS) sedia untuk GitHub, Cloudflare Pages dan Neon PostgreSQL",
+  "scripts": {
+    "dev": "wrangler pages dev .",
+    "deploy": "wrangler pages deploy ."
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^0.10.4"
+  }
+}
