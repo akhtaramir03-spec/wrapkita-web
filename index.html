@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WRAPKITA — Kedai Wrap Artisanal | Ayam, Daging &amp; Campur</title>
+  <meta name="description" content="Kedai wrap konsep moden di Malaysia. Nikmati Wrap Ayam, Wrap Daging, Wrap Ayam Campur Daging, French Fries, Curly Fries, Coleslaw, Mashed Potato &amp; pelbagai minuman sejuk. Bayar mudah dengan Touch 'n Go eWallet &amp; FPX." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header / Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#muka-depan" class="brand" aria-label="WRAPKITA Laman Utama">
+        <span class="brand-icon" aria-hidden="true">🌯</span>
+        <span class="brand-text">
+          <strong>WRAPKITA</strong>
+          <small>KEDAI WRAP ARTISANAL</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Navigasi Utama">
+        <a href="#muka-depan">Muka Depan</a>
+        <a href="#menu-wrap">Menu Wrap</a>
+        <a href="#add-on">Add-On</a>
+        <a href="#minuman">Minuman</a>
+        <a href="#pembayaran">Pembayaran</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="cart-btn" id="openCartBtn" type="button" aria-label="Buka Troli Pesanan">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="9" cy="21" r="1"></circle>
+            <circle cx="20" cy="21" r="1"></circle>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+          </svg>
+          <span>Troli</span>
+          <span class="cart-badge" id="cartBadge">0</span>
+        </button>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Menu Mudah Alih" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Muka Depan / Hero Section -->
+    <section class="hero" id="muka-depan">
+      <div class="hero-bg-glow" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-pill">
+            <span class="dot"></span>
+            100% Halal • Konsep Wrap Segar &amp; Padat
+          </div>
+          <h1>
+            Selamat Datang ke <span class="highlight">WRAPKITA</span> —<br />
+            Syurga <span class="underline-accent">Wrap</span> Sebenar Anda!
+          </h1>
+          <p class="hero-desc">
+            Kami ialah kedai makanan berkonsepkan <strong>wrap bakar panas</strong> yang menggabungkan isi
+            <strong>Ayam Panggang</strong>, <strong>Daging Perap</strong>, dan <strong>Ayam Campur Daging</strong>
+            bersama sayur segar, sos rahsia berkrim, kentang goreng rangup, coleslaw, mashed potato, serta pilihan minuman sejuk menyegarkan.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#menu-wrap" class="btn btn-primary">Pesan Wrap Sekarang</a>
+            <a href="#pembayaran" class="btn btn-outline">Terus ke Pembayaran</a>
+          </div>
+
+          <div class="hero-trust">
+            <div class="trust-item">
+              <strong>3 Pilihan Utama</strong>
+              <span>Ayam, Daging &amp; Campur</span>
+            </div>
+            <div class="trust-divider"></div>
+            <div class="trust-item">
+              <strong>4 Add-On Padu</strong>
+              <span>Fries, Curly, Coleslaw &amp; Smash</span>
+            </div>
+            <div class="trust-divider"></div>
+            <div class="trust-item">
+              <strong>Bayaran Digital</strong>
+              <span>TnG eWallet &amp; FPX Bank</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-image-card">
+            <img src="assets/hero-wrap.jpg" alt="Wrap istimewa WRAPKITA berintikan ayam, daging, keju cair dan sayur segar" />
+            <div class="floating-badge top-left">
+              <span>🔥</span>
+              <div>
+                <strong>Dibakar Panas</strong>
+                <small>Tortilla rangup di luar, berjus di dalam</small>
+              </div>
+            </div>
+            <div class="floating-badge bottom-right">
+              <span>⭐ 4.9</span>
+              <div>
+                <strong>Pilihan Pelanggan</strong>
+                <small>Lebih 1,200+ wrap terjual minggu ini</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Konsep Kedai Strip -->
+      <div class="container">
+        <div class="concept-strip">
+          <div class="concept-card">
+            <span class="concept-icon">🔥</span>
+            <div>
+              <h3>Perapan Istimewa</h3>
+              <p>Ayam &amp; daging diperap 12 jam dengan rempah ratus rahsia sebelum dipanggang.</p>
+            </div>
+          </div>
+          <div class="concept-card">
+            <span class="concept-icon">🥬</span>
+            <div>
+              <h3>Sayur &amp; Sos Segar</h3>
+              <p>Salad rangup, tomato manis dan sos bawang putih, BBQ serta keju buatan sendiri.</p>
+            </div>
+          </div>
+          <div class="concept-card">
+            <span class="concept-icon">💳</span>
+            <div>
+              <h3>TnG &amp; FPX Pantas</h3>
+              <p>Tempah atas talian dan bayar terus guna Touch 'n Go eWallet atau bank FPX.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu Utama: Wrap -->
+    <section class="section" id="menu-wrap">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">MENU UTAMA KAMI</span>
+          <h2>Pilihan Wrap Berkonsepkan Bakar Panas</h2>
+          <p>Pilih jenis wrap kegemaran anda, tentukan saiz dan sos pilihan, kemudian masukkan ke troli.</p>
+        </div>
+
+        <div class="wrap-grid" id="wrapGrid">
+          <!-- Rendered dynamically by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Add-On Section -->
+    <section class="section section-alt" id="add-on">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">PELENGKAP HIDANGAN</span>
+          <h2>Add-On Kentang, Coleslaw &amp; Potato Smash</h2>
+          <p>Lengkapkan set wrap anda dengan hidangan sampingan panas dan berkrim.</p>
+        </div>
+
+        <div class="addon-grid" id="addonGrid">
+          <!-- Rendered dynamically by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Minuman Section -->
+    <section class="section" id="minuman">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">PENYEGAR TEKAK</span>
+          <h2>Pelbagai Jenis Minuman Sejuk</h2>
+          <p>Dari minuman berkarbonat klasik seperti Coke, Fanta dan Sprite hinggalah teh ais serta Milo kaw.</p>
+        </div>
+
+        <div class="drink-filters" id="drinkFilters" role="tablist" aria-label="Kategori Minuman">
+          <button class="filter-btn active" data-category="all" type="button">Semua Minuman</button>
+          <button class="filter-btn" data-category="soda" type="button">Air Bergas</button>
+          <button class="filter-btn" data-category="tea" type="button">Teh &amp; Coklat</button>
+          <button class="filter-btn" data-category="fresh" type="button">Ringan &amp; Isotonik</button>
+        </div>
+
+        <div class="drink-grid" id="drinkGrid">
+          <!-- Rendered dynamically by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Ruang Pembayaran (Payment Section) -->
+    <section class="section section-payment" id="pembayaran">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">RUANG PEMBAYARAN</span>
+          <h2>Bayar Dengan Touch 'n Go eWallet atau FPX Bank</h2>
+          <p>Semak ringkasan pesanan anda, pilih kaedah pembayaran, dan sahkan tempahan serta-merta.</p>
+        </div>
+
+        <div class="payment-layout">
+          <!-- Ringkasan Pesanan -->
+          <div class="payment-summary-card">
+            <div class="card-head">
+              <h3>Ringkasan Pesanan</h3>
+              <button class="text-btn" id="clearCartBtn" type="button">Kosongkan Troli</button>
+            </div>
+
+            <div class="checkout-items" id="checkoutItems">
+              <!-- Populated by app.js -->
+            </div>
+
+            <div class="price-breakdown">
+              <div class="price-row">
+                <span>Subjumlah</span>
+                <span id="subtotalText">RM 0.00</span>
+              </div>
+              <div class="price-row">
+                <span>Caj Pembungkusan</span>
+                <span id="packagingText">RM 0.00</span>
+              </div>
+              <div class="price-row total">
+                <span>Jumlah Perlu Dibayar</span>
+                <span id="totalText">RM 0.00</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Borang & Kaedah Pembayaran -->
+          <form class="payment-form-card" id="paymentForm" novalidate>
+            <h3>Maklumat Pelanggan &amp; Kaedah Bayaran</h3>
+
+            <div class="form-row-2">
+              <div class="form-group">
+                <label for="customerName">Nama Penuh</label>
+                <input type="text" id="customerName" name="customerName" placeholder="Contoh: Aiman Hakim" required />
+              </div>
+              <div class="form-group">
+                <label for="customerPhone">No. Telefon (WhatsApp)</label>
+                <input type="tel" id="customerPhone" name="customerPhone" placeholder="Contoh: 012-3456789" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="orderType">Jenis Pengambilan</label>
+              <select id="orderType" name="orderType">
+                <option value="pickup">Ambil Sendiri di Kedai (Self-Pickup)</option>
+                <option value="dinein">Makan di Kedai (Dine-In)</option>
+                <option value="delivery">Penghantaran Sekitar Kawasan</option>
+              </select>
+            </div>
+
+            <div class="form-group" id="addressGroup" hidden>
+              <label for="customerAddress">Alamat Penghantaran</label>
+              <textarea id="customerAddress" name="customerAddress" rows="2" placeholder="Masukkan alamat lengkap anda..."></textarea>
+            </div>
+
+            <div class="payment-methods">
+              <label class="method-label">Pilih Kaedah Pembayaran</label>
+              <div class="method-tabs">
+                <label class="method-card active" data-method="tng">
+                  <input type="radio" name="paymentMethod" value="tng" checked />
+                  <div class="method-badge tng-badge">TnG</div>
+                  <div>
+                    <strong>Touch 'n Go eWallet</strong>
+                    <small>Imbas QR atau terus melalui aplikasi TnG</small>
+                  </div>
+                </label>
+
+                <label class="method-card" data-method="fpx">
+                  <input type="radio" name="paymentMethod" value="fpx" />
+                  <div class="method-badge fpx-badge">FPX</div>
+                  <div>
+                    <strong>FPX Online Banking</strong>
+                    <small>Maybank2u, CIMB Clicks, Bank Islam &amp; lain-lain</small>
+                  </div>
+                </label>
+              </div>
+            </div>
+
+            <!-- Panel TnG -->
+            <div class="method-panel" id="tngPanel">
+              <div class="tng-box">
+                <div class="tng-qr" aria-hidden="true">
+                  <svg viewBox="0 0 100 100" width="92" height="92">
+                    <rect width="100" height="100" rx="10" fill="#ffffff"/>
+                    <rect x="10" y="10" width="26" height="26" rx="4" fill="#005EB8"/>
+                    <rect x="16" y="16" width="14" height="14" rx="2" fill="#ffffff"/>
+                    <rect x="20" y="20" width="6" height="6" fill="#005EB8"/>
+                    <rect x="64" y="10" width="26" height="26" rx="4" fill="#005EB8"/>
+                    <rect x="70" y="16" width="14" height="14" rx="2" fill="#ffffff"/>
+                    <rect x="74" y="20" width="6" height="6" fill="#005EB8"/>
+                    <rect x="10" y="64" width="26" height="26" rx="4" fill="#005EB8"/>
+                    <rect x="16" y="70" width="14" height="14" rx="2" fill="#ffffff"/>
+                    <rect x="20" y="74" width="6" height="6" fill="#005EB8"/>
+                    <rect x="44" y="14" width="8" height="8" fill="#005EB8"/>
+                    <rect x="44" y="28" width="12" height="8" fill="#005EB8"/>
+                    <rect x="14" y="44" width="12" height="8" fill="#005EB8"/>
+                    <rect x="34" y="44" width="18" height="12" fill="#005EB8"/>
+                    <rect x="60" y="44" width="12" height="8" fill="#005EB8"/>
+                    <rect x="78" y="44" width="12" height="16" fill="#005EB8"/>
+                    <rect x="44" y="64" width="14" height="10" fill="#005EB8"/>
+                    <rect x="64" y="68" width="12" height="12" fill="#005EB8"/>
+                    <rect x="80" y="76" width="10" height="14" fill="#005EB8"/>
+                    <rect x="44" y="80" width="14" height="10" fill="#005EB8"/>
+                  </svg>
+                </div>
+                <div class="tng-info">
+                  <span class="tng-tag">DuitNow QR / Touch 'n Go eWallet</span>
+                  <h4>WRAPKITA ENTERPRISE</h4>
+                  <p>Tekan butang <strong>Bayar Sekarang</strong> untuk menjana pengesahan pembayaran TnG eWallet anda.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Panel FPX -->
+            <div class="method-panel" id="fpxPanel" hidden>
+              <div class="form-group">
+                <label for="fpxBank">Pilih Bank Anda (FPX)</label>
+                <select id="fpxBank" name="fpxBank">
+                  <option value="">-- Sila Pilih Bank --</option>
+                  <option value="Maybank2u">Maybank2u</option>
+                  <option value="CIMB Clicks">CIMB Clicks</option>
+                  <option value="Public Bank (PBe)">Public Bank (PBe)</option>
+                  <option value="RHB Now">RHB Now</option>
+                  <option value="Bank Islam">Bank Islam</option>
+                  <option value="Hong Leong Connect">Hong Leong Connect</option>
+                  <option value="AmOnline">AmBank (AmOnline)</option>
+                  <option value="myBSN">BSN (myBSN)</option>
+                </select>
+              </div>
+              <p class="fpx-note">🔒 Sambungan selamat melalui gerbang pembayaran FPX Malaysia.</p>
+            </div>
+
+            <div class="form-error" id="formError" role="alert" hidden></div>
+
+            <button type="submit" class="btn btn-primary btn-full" id="payNowBtn">
+              Bayar Sekarang • <span id="payBtnAmount">RM 0.00</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="brand footer-brand">
+          <span class="brand-icon" aria-hidden="true">🌯</span>
+          <span class="brand-text">
+            <strong>WRAPKITA</strong>
+            <small>KEDAI WRAP ARTISANAL</small>
+          </span>
+        </div>
+        <p class="footer-desc">
+          Kedai wrap moden yang menghidangkan wrap ayam, daging, dan campuran segar setiap hari bersama add-on dan minuman pilihan rakyat Malaysia.
+        </p>
+      </div>
+      <div>
+        <h4>Menu Pantas</h4>
+        <ul>
+          <li><a href="#menu-wrap">Wrap Ayam &amp; Daging</a></li>
+          <li><a href="#add-on">Kentang &amp; Potato Smash</a></li>
+          <li><a href="#minuman">Pelbagai Minuman</a></li>
+          <li><a href="#pembayaran">Pembayaran TnG / FPX</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Waktu Operasi</h4>
+        <p>Setiap Hari: 11:00 Pagi – 11:00 Malam</p>
+        <p>Lokasi: No. 18, Jalan Makanan Sedap, Kuala Lumpur</p>
+        <p>WhatsApp: 012-345 6789</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 WRAPKITA. Dibina dengan HTML, CSS &amp; JavaScript. Sedia untuk GitHub, Cloudflare &amp; Neon.</p>
+    </div>
+  </footer>
+
+  <!-- Slide-out Cart Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Troli Pesanan" hidden>
+    <div class="drawer-header">
+      <h3>Troli Pesanan Anda</h3>
+      <button class="icon-close" id="closeCartBtn" type="button" aria-label="Tutup Troli">&times;</button>
+    </div>
+    <div class="drawer-body" id="drawerItems">
+      <!-- Populated by app.js -->
+    </div>
+    <div class="drawer-footer">
+      <div class="price-row total">
+        <span>Jumlah</span>
+        <span id="drawerTotal">RM 0.00</span>
+      </div>
+      <a href="#pembayaran" class="btn btn-primary btn-full" id="goToPaymentBtn">Terus ke Ruang Pembayaran</a>
+    </div>
+  </aside>
+
+  <!-- Receipt Modal -->
+  <div class="modal-backdrop" id="receiptModal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="receiptTitle">
+      <div class="receipt-check">✓</div>
+      <h3 id="receiptTitle">Pembayaran Berjaya!</h3>
+      <p class="receipt-sub">Terima kasih kerana menempah di <strong>WRAPKITA</strong>. Pesanan anda sedang disediakan.</p>
+      <div class="receipt-details" id="receiptDetails"></div>
+      <button class="btn btn-primary btn-full" id="closeReceiptBtn" type="button">Tutup Resit</button>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
