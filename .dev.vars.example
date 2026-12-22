@@ -1,0 +1,2 @@
+# Salin fail ini kepada .dev.vars untuk ujian tempatan dengan Wrangler
+DATABASE_URL=postgresql://USER:PASSWORD@YOUR-NEON-HOST.neon.tech/neondb?sslmode=require
